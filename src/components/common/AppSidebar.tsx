@@ -1,4 +1,24 @@
-import { BookOpen, Gauge } from 'lucide-react';
+import {
+  Activity,
+  ArrowLeftRight,
+  BookOpen,
+  Calendar,
+  ChartColumn,
+  FileChartColumn,
+  TrendingDown,
+  TrendingUp,
+  User,
+  UserGroup,
+  BuildingComplex,
+  Settings,
+  ShieldCheck,
+  Network,
+  Target,
+  FolderKanban,
+  CalendarRange,
+  Wallet,
+  LayoutDashboard,
+} from 'lucide-react';
 import { NavLink, useLocation } from 'react-router';
 import {
   Sidebar,
@@ -42,7 +62,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
           <SidebarMenuItem>
             <SidebarMenuButton isActive={isPathActive(pathname, '/dashboard')} className='h-10 px-3 text-sm'>
               <NavLink to='/dashboard' className='flex items-center gap-3'>
-                <Gauge aria-hidden='true' />
+                <LayoutDashboard aria-hidden='true' />
                 <span>Dashboard</span>
               </NavLink>
             </SidebarMenuButton>
@@ -55,6 +75,167 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
           <SidebarGroupContent>
             <SidebarMenu className='gap-1'></SidebarMenu>
           </SidebarGroupContent>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/members')} className='h-10 px-3 text-sm'>
+              <NavLink to='/members' className='flex items-center gap-3'>
+                <User aria-hidden='true' />
+                <span>Member</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/members')} className='h-10 px-3 text-sm'>
+              <NavLink to='/members' className='flex items-center gap-3'>
+                <Network aria-hidden='true' />
+                <span>Organisasi</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/members')} className='h-10 px-3 text-sm'>
+              <NavLink to='/members' className='flex items-center gap-3'>
+                <BuildingComplex aria-hidden='true' />
+                <span>Divisi</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+        </SidebarGroup>
+        <SidebarGroup className='p-0'>
+          <SidebarGroupLabel className='h-8 px-3 text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground'>
+            Kegiatan
+          </SidebarGroupLabel>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/event')} className='h-10 px-3 text-sm'>
+              <NavLink to='/event' className='flex items-center gap-3'>
+                <Calendar aria-hidden='true' />
+                <span>Event</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/absensi')} className='h-10 px-3 text-sm'>
+              <NavLink to='/absensi' className='flex items-center gap-3'>
+                <Activity aria-hidden='true' />
+                <span>Absensi</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/analisa-kehadiran')} className='h-10 px-3 text-sm'>
+              <NavLink to='/analisa-kehadiran' className='flex items-center gap-3'>
+                <ChartColumn aria-hidden='true' />
+                <span>Analisa Kehadiran</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/analisa-kehadiran')} className='h-10 px-3 text-sm'>
+              <NavLink to='/analisa-kehadiran' className='flex items-center gap-3'>
+                <CalendarRange aria-hidden='true' />
+                <span>Kalender Kegiatan</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+        </SidebarGroup>
+        <SidebarGroup className='p-0'>
+          <SidebarGroupLabel className='h-8 px-3 text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground'>
+            Rekrutmen
+          </SidebarGroupLabel>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/rekrutmen')} className='h-10 px-3 text-sm'>
+              <NavLink to='/rekrutmen' className='flex items-center gap-3'>
+                <UserGroup aria-hidden='true' />
+                <span>Pendaftar</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+        </SidebarGroup>
+        <SidebarGroup className='p-0'>
+          <SidebarGroupLabel className='h-8 px-3 text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground'>
+            Project & Program
+          </SidebarGroupLabel>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/rekrutmen')} className='h-10 px-3 text-sm'>
+              <NavLink to='/rekrutmen' className='flex items-center gap-3'>
+                <FolderKanban aria-hidden='true' />
+                <span>Project</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/rekrutmen')} className='h-10 px-3 text-sm'>
+              <NavLink to='/rekrutmen' className='flex items-center gap-3'>
+                <Target aria-hidden='true' />
+                <span>Program Kerja</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+        </SidebarGroup>
+        <SidebarGroup className='p-0'>
+          <SidebarGroupLabel className='h-8 px-3 text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground'>
+            Keuangan
+          </SidebarGroupLabel>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/rekrutmen')} className='h-10 px-3 text-sm'>
+              <NavLink to='/rekrutmen' className='flex items-center gap-3'>
+                <Wallet aria-hidden='true' />
+                <span>Overview Keuangan</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/rekrutmen')} className='h-10 px-3 text-sm'>
+              <NavLink to='/rekrutmen' className='flex items-center gap-3'>
+                <TrendingUp aria-hidden='true' />
+                <span>Pemasukan</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/rekrutmen')} className='h-10 px-3 text-sm'>
+              <NavLink to='/rekrutmen' className='flex items-center gap-3'>
+                <TrendingDown aria-hidden='true' />
+                <span>Pengeluaran</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/rekrutmen')} className='h-10 px-3 text-sm'>
+              <NavLink to='/rekrutmen' className='flex items-center gap-3'>
+                <ArrowLeftRight aria-hidden='true' />
+                <span>Transaksi</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/rekrutmen')} className='h-10 px-3 text-sm'>
+              <NavLink to='/rekrutmen' className='flex items-center gap-3'>
+                <FileChartColumn aria-hidden='true' />
+                <span>Laporan Keuangan</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+        </SidebarGroup>
+        <SidebarGroup className='p-0'>
+          <SidebarGroupLabel className='h-8 px-3 text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground'>
+            Pengaturan
+          </SidebarGroupLabel>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/rekrutmen')} className='h-10 px-3 text-sm'>
+              <NavLink to='/rekrutmen' className='flex items-center gap-3'>
+                <ShieldCheck aria-hidden='true' />
+                <span>Role & Permissions</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton isActive={isPathActive(pathname, '/rekrutmen')} className='h-10 px-3 text-sm'>
+              <NavLink to='/rekrutmen' className='flex items-center gap-3'>
+                <Settings aria-hidden='true' />
+                <span>Pengaturan Sistem</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
         </SidebarGroup>
       </SidebarContent>
 
